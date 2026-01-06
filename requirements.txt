@@ -1,0 +1,5 @@
+python-dotenv
+transformers
+tensorflow
+tf-keras
+pillow
